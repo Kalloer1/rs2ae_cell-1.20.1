@@ -4,6 +4,7 @@ build/
 .idea/
 *.iml
 src/generated/
+.workbuddy/
 
 # third-party mod jars needed for compileOnly (AE2 / RS / guideme)
 libs/
