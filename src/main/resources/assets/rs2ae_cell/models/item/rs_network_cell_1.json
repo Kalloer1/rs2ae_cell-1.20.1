@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rs2ae_cell:item/rs_network_cell_1",
+    "layer1": "rs2ae_cell:item/storage_cell_led"
+  }
+}

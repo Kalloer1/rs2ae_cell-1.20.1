@@ -1,0 +1,9 @@
+run/
+build/
+.gradle/
+.idea/
+*.iml
+src/generated/
+
+# third-party mod jars needed for compileOnly (AE2 / RS / guideme)
+libs/
